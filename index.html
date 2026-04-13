@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pokedex</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style/style.css" media="all">
+    <script src="script/script.js" async></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+    <img data-aos="fade-up" class="mx-auto mt-5"
+        src="https://raw.githubusercontent.com/PokeAPI/media/master/logo/pokeapi_256.png" alt="header image">
+    <div data-aos="fade-up" class="flex justify-center mx-auto mt-5">
+        <input id="search-input" class="p-3 bg-yellow-200 border-2 border-yellow-400 rounded-l-md" type="text"
+            name="search" placeholder="Search for a Pokemon...">
+        <button id="search-btn" class="p-3 bg-blue-300 border-2 border-blue-500 rounded-r-md" type="button">
+            Go
+        </button>
+    </div>
+
+    <!-- results -->
+    <div>
+        <div id="results" data-aos="fade-up" data-aos-delay="100"
+            class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4 mt-4 px-5"></div>
+
+        <div id="pagination" data-aos="fade-up" data-aos-delay="200" class="flex justify-center mt-4 gap-3 mb-5">
+            <button id="prevPage" class="bg-yellow-200 border-2 border-yellow-400 rounded rounded-md py-3 px-7">
+                Previous page
+            </button>
+            <button id="nextPage" class="bg-blue-300 border-2 border-blue-500 rounded rounded-md py-3 px-7">
+                Next page
+            </button>
+        </div>
+    </div>
+</body>
+
+</html>

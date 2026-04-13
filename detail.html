@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <script src="script/detail.js" async></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" async></script>
+    <title>Pokedex</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body class="flex flex-col items-center justify-center min-h-screen w-full p-4">
+
+    <div id="container" class="flex flex-col md:flex-row gap-5 w-full max-w-5xl items-stretch justify-center">
+
+        <!-- LEFT -->
+        <div data-aos="fade-down" id="left" class="flex flex-col gap-5 w-full md:w-1/2">
+
+            <div id="summary"
+                class="flex flex-col gap-5 items-center justify-between p-5 rounded-xl w-full bg-gray-100">
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div id="right" class="flex flex-col gap-5 w-full md:w-1/2">
+
+            <div data-aos="fade-left" data-aos-delay="100" id="abilities"
+                class="flex flex-col gap-2 p-5 rounded-xl w-full bg-gray-100">
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200" id="stats"
+                class="flex flex-col gap-2 p-5 rounded-xl w-full bg-gray-100">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PAGINATION -->
+    <div data-aos="fade-up" data-aos-delay="300" id="pagination"
+        class="flex flex-col sm:flex-row justify-center items-center mt-8 gap-3 w-full">
+
+        <button id="prevPokemon"
+            class="bg-yellow-200 border-2 border-yellow-400 rounded-md text-nowrap py-3 px-6 w-full sm:w-auto">
+            Previous pokemon
+        </button>
+
+        <button id="nextPokemon"
+            class="bg-blue-300 border-2 border-blue-500 rounded-md py-3 px-6 w-full text-nowrap sm:w-auto">
+            Next pokemon
+        </button>
+
+        <a id="home"
+            class="bg-green-200 border-2 border-green-400 rounded-md py-3 px-6 w-full text-center text-nowrap sm:w-auto"
+            href="index.html">
+            Home
+        </a>
+    </div>
+
+</body>
+
+</html>
